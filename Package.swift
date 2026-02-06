@@ -23,7 +23,8 @@ let package = Package(
                 "Resources/CardScan.storyboard"
             ],
             resources: [
-                .process("Resources")
+                .process("Resources"),
+                .process("Classes/SSDOcr.mlmodel")
             ]
         )
     ]
